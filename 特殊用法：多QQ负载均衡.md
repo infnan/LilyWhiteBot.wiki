@@ -36,7 +36,14 @@ bot:
 ### LilyWhiteBot 配置文件
 LilyWhiteBot/config.yml，`qq.apiRoot`设置为`http://haproxy`。
 
-`plugins`中追加`filter`，并在配置文件尾部追加
+`plugins`中追加`filter`
+```yaml
+plugins:
+  - transport
+  ...
+  - filter
+```
+在配置文件尾部追加
 ```yaml
 filter:
   filters:
@@ -59,7 +66,7 @@ filter:
 ### haproxy.cfg
 ```
 global
-    log 127.0.0.1  local0 debug
+    log 127.0.0.1 local0 info
 
 defaults
     mode http
@@ -98,7 +105,6 @@ services:
     image: haproxy
     restart: always
     volumes:
-      - /dev/log:/dev/log
       - ./haproxy.cfg:/usr/local/etc/haproxy/haproxy.cfg
 
   coolq1:
