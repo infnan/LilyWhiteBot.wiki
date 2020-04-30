@@ -5,6 +5,7 @@
 ## 准备工作
 1. 注册多个QQ号，分别挂机挂到太阳，并且全部绑定手机（以免被风控无法登录）。下面假设用了三个QQ，第一个QQ是主账号。
 2. 将这些QQ号全部加入到同一QQ群中。
+3. 为避免迷惑，这些QQ号可采用相同头像、相同群名片与相同头衔。但只有主账号能响应消息与命令。
 
 ## 目录文件结构
 ```
@@ -20,16 +21,19 @@ bot:
      io.github.richardchien.coolqhttpapi.cpk
      io.github.richardchien.coolqhttpapi:
        config.json
+    ...
   coolq2:
     app:
      io.github.richardchien.coolqhttpapi.cpk
      io.github.richardchien.coolqhttpapi:
        config.json
+    ...
   coolq3:
     app:
      io.github.richardchien.coolqhttpapi.cpk
      io.github.richardchien.coolqhttpapi:
        config.json
+    ...
 ```
 
 ## 配置文件
