@@ -107,6 +107,8 @@ services:
     environment:
       VNC_PASSWD: VNC密码
       COOLQ_ACCOUNT: 你的机器人账号
+      # 如果使用酷Q Pro 则需要解除下面的注释
+      # COOLQ_URL: http://dlsec.cqp.me/cqp-full
 
   lilywhitebot:
     build: ./LilyWhiteBot
@@ -125,4 +127,7 @@ docker-compose up -d
 
 第一次启动时，需安装配置酷 Q。调整服务器防火墙，放行9000端口，然后使用浏览器访问`http://你的服务器IP:9000`，输入VNC密码，进行酷 Q 的安装与登录操作。登录成功后，启用 CoolQ HTTP API 插件，然后在界面中重启酷 Q。
 
-配置完成后，检查机器人是否正常运行。酷 Q 与 CoolQ HTTP API 插件可在酷 Q 软件中查看，而互联机器人日志可通过`docker logs bot_lilywhitebot_1`命令查看。
+配置完成后，检查机器人是否正常运行。酷 Q 与 CoolQ HTTP API 插件日志可在酷 Q 软件中查看，而互联机器人日志可通过`docker logs bot_lilywhitebot_1`命令查看。
+
+## 其他说明
+由于酷 Q 仅支持 x86_64 平台，因此在需要 QQ 的情况下，程序不能在树莓派等硬件上运行。
