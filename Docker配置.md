@@ -1,8 +1,5 @@
 在 Docker 中运行
 ===
-
-注意：如果使用酷 Q，其插件需要使用 CoolQ HTTP API 而非 cqsockertapi，否则程序无法连接。
-
 下面是一个基于 Docker Compose 的示例配置方法：
 
 ## 1. 配置机器人账号
@@ -46,7 +43,7 @@ cp config.example.yml config.yml
 cp badwords.example.yml badwords.yml
 ```
 
-如果您是从旧版本升级而来，您可以继续使用json文件（然而程序会优先读取yaml文件，注意处理冲突）。因yaml更适合维护配置，建议花点时间转一下格式。
+如果您是从旧版本升级而来，您可以继续使用json文件（然而程序会优先读取yaml文件，注意处理冲突）。因yaml更适合维护配置，建议花点时间转一下格式。另外 cqsocketapi 并非为 Docker 设计。启用 Docker 之后该插件将无法连接，需换成 CoolQ HTTP API 并重新配置。
 
 根据示例配置文件中的注释修改两个配置文件。其中，config.yml的 QQ 部分有几处需要留意的地方：
 
